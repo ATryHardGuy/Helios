@@ -1,0 +1,14 @@
+/Users/marcusmoton/Coding/Rust/helios/target/release/deps/serde-1ceb326aada536a4.d: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/marcusmoton/Coding/Rust/helios/target/release/build/serde-5dfe519da97fe664/out/private.rs
+
+/Users/marcusmoton/Coding/Rust/helios/target/release/deps/libserde-1ceb326aada536a4.rlib: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/marcusmoton/Coding/Rust/helios/target/release/build/serde-5dfe519da97fe664/out/private.rs
+
+/Users/marcusmoton/Coding/Rust/helios/target/release/deps/libserde-1ceb326aada536a4.rmeta: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/marcusmoton/Coding/Rust/helios/target/release/build/serde-5dfe519da97fe664/out/private.rs
+
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/Users/marcusmoton/Coding/Rust/helios/target/release/build/serde-5dfe519da97fe664/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/marcusmoton/Coding/Rust/helios/target/release/build/serde-5dfe519da97fe664/out

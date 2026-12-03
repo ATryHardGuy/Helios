@@ -1,0 +1,11 @@
+/Users/marcusmoton/Coding/Rust/helios/target/debug/deps/naga_types-72998dfdada05c89.d: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/glsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/hlsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/msl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/spv.rs
+
+/Users/marcusmoton/Coding/Rust/helios/target/debug/deps/libnaga_types-72998dfdada05c89.rlib: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/glsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/hlsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/msl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/spv.rs
+
+/Users/marcusmoton/Coding/Rust/helios/target/debug/deps/libnaga_types-72998dfdada05c89.rmeta: /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/lib.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/glsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/hlsl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/msl.rs /Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/spv.rs
+
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/lib.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/glsl.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/hlsl.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/msl.rs:
+/Users/marcusmoton/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/naga-types-30.0.2/src/spv.rs:
